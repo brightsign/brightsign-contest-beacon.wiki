@@ -1,1 +1,1 @@
-Welcome to the brightsign-contest-beacon wiki!
+This Wiki site will be used to provide implementation details for the project. Please see the main README page for a general overview.
